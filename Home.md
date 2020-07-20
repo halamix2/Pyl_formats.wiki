@@ -1,8 +1,8 @@
 * Formats
     * [[.DAT archive]]
     * [[.SPR file]]
-    <!--* [[.PIC]]
-    * [[.MSK mask]]
+    * [[.PIC]]
+    <!--* [[.MSK mask]]
     * [[.CHS]]
     * [[.CHM]]
     * [[.CHT]]
