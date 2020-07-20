@@ -1,1 +1,9 @@
-Welcome to the Pyl_formats wiki!
+* Formats
+    * [[.DAT archive]]
+    * [[.SPR file]]
+    * [[.PIC]]
+    * [[.MSK mask]]
+    * [[.CHS]]
+    * [[.CHM]]
+    * [[.CHT]]
+    * [[.CHE]]
