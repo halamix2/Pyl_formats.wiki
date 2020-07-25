@@ -3,10 +3,10 @@
     * [[.DAT archive]]
     * [[.SPR file]]
     * [[.PIC]]
+    * [[.CHT archive]]
     <!--* [[.MSK mask]]
     * [[.CHS]]
     * [[.CHM]]
-    * [[.CHT]]
     * [[.CHE]]
 * Levels
     * [[LEVEL.ENT]]
