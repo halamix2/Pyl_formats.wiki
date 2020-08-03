@@ -6,7 +6,7 @@
         * [[.CHT archive]]
         * [[.MSK mask]]
         * [[.CHS]]
-        * [[.CHM]]
+        * [[.CHM mesh]]
         * [[.CHE]]
 * Levels
     * [[LEVEL.ENT]]
