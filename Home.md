@@ -13,5 +13,5 @@
     * [[LEVEL.GRF]]
     * [[LEVEL.LNG]]
     * [[MAP.DAT]]
-    * [[MAP.GFX]]
+    * [[MAP.GFX - same as .DAT|.DAT archive]]
     * [[MAP.LHT]]
