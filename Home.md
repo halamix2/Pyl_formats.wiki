@@ -7,7 +7,7 @@
         * [[.MSK mask]]
         * [[.CHS]]
         * [[.CHM mesh]]
-        * [[.CHE]]
+        * [[.CHE camera data]]
 * Levels
     * [[LEVEL.ENT]]
     * [[LEVEL.GRF]]
