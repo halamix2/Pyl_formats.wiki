@@ -7,6 +7,7 @@
         * [[.MSK mask]]
         * [[.CHS]]
         * [[.CHM archive]]
+            * [[.LWO]]
         * [[.CHE camera data]]
 * Levels
     * [[LEVEL.ENT]]
