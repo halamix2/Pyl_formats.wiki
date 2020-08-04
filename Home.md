@@ -6,7 +6,7 @@
         * [[.CHT archive]]
         * [[.MSK mask]]
         * [[.CHS]]
-        * [[.CHM mesh]]
+        * [[.CHM archive]]
         * [[.CHE camera data]]
 * Levels
     * [[LEVEL.ENT]]
