@@ -15,6 +15,6 @@
     * [[LEVEL.LNG]]
     * [[MAP.DAT]]
     * [[MAP.GFX - same as .DAT|.DAT archive]]
-        * [[Mipmap files]]
+        * [[Mipmap file]]
     * [[MAP.LHT - same as .DAT|.DAT archive]]
         * [[.LCP]]
