@@ -2,9 +2,9 @@
     * [[.DAT archive]]
         * [[.SPR file]]
         * [[.PIC]]
+        * [[.MSK mask]]
         * objects
             * [[.CHT archive]]
-            * [[.MSK mask]]
             * [[.CHS]]
             * [[.CHM archive]]
                 * [[.LWO???|.LWO]]
