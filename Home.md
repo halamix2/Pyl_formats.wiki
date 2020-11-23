@@ -10,9 +10,9 @@
                 * [[.LWO???|.LWO]]
             * [[.CHE camera data]]
 * Levels
-    * [[LEVEL.ENT]]
+    * [[LEVEL.ENT - text file|LEVEL.ENT]]
     * [[LEVEL.GRF]]
-    * [[LEVEL.LNG]]
+    * [[LEVEL.LNG language data|LEVEL.LNG]]
     * [[MAP.DAT]]
     * [[MAP.GFX - same as .DAT|.DAT archive]]
         * [[Mipmap file]]
