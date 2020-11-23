@@ -1,14 +1,14 @@
 * Formats
     * [[.DAT archive]]
-    * [[.SPR file]]
-    * [[.PIC]]
-    * objects
-        * [[.CHT archive]]
-        * [[.MSK mask]]
-        * [[.CHS]]
-        * [[.CHM archive]]
+        * [[.SPR file]]
+        * [[.PIC]]
+        * objects
+            * [[.CHT archive]]
+            * [[.MSK mask]]
+            * [[.CHS]]
+            * [[.CHM archive]]
             * [[.LWO]]
-        * [[.CHE camera data]]
+            * [[.CHE camera data]]
 * Levels
     * [[LEVEL.ENT]]
     * [[LEVEL.GRF]]
