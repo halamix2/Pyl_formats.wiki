@@ -4,7 +4,7 @@
         * [[.PIC]] - probably done
         * [[.MSK mask]]
         * objects
-            * [[.CHT archive]] - **done**
+            * [[.CHT graphics archive|.CHT archive]] - **done**
             * [[.CHS]]
             * [[.CHM archive]]
                 * [[.LWO???|.LWO]]
