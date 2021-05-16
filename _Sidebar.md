@@ -9,7 +9,7 @@
         * [[.CHS]]
         * [[.CHM archive]]
             * [[.LWO]]
-        * [[.CHE]]
+        * [[.CHE|.CHE camera data]]
 * Levels
     * [[LEVEL.ENT]]
     * [[LEVEL.GRF]]
